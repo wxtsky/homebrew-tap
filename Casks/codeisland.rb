@@ -1,6 +1,6 @@
 cask "codeisland" do
-  version "1.0.42"
-  sha256 "4711caf6b5c7b4e0bbae0287f9c720754283dbfe1b18084fca4381ff3a0b435f"
+  version "1.0.43"
+  sha256 "0635f93af5c33f4a269fd80e7421986ea55f68b960e5fbb7d7edb17ec09a5660"
 
   url "https://github.com/wxtsky/CodeIsland/releases/download/v#{version}/CodeIsland.dmg"
   name "CodeIsland"
